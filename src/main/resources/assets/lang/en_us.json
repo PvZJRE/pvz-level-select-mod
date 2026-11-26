@@ -1,0 +1,14 @@
+{
+  "levelselect.title.fallback": "Adventure Mode",
+  "levelselect.playthrough.first": "Adventure Mode - First Playthrough",
+  "levelselect.playthrough.second": "Adventure Mode - Second Playthrough",
+  "levelselect.second.suffix": " - Second Playthrough",
+  "levelselect.second.prefix": "F",
+  "levelselect.stage.1": "Zombie Attack",
+  "levelselect.stage.2": "Darkness Falls",
+  "levelselect.stage.3": "Backyard Trouble",
+  "levelselect.stage.4": "Foggy Depths",
+  "levelselect.stage.5": "Rooftop Battle",
+  "levelselect.locked.title": "Level Locked",
+  "levelselect.locked.body": "You must complete the previous levels to unlock this level"
+}

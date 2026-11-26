@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "pvz-level-select-mod",
+  "version": "1.0.0",
+  "icon": "assets/pvz-level-select-mod/icon.png",
+  "name": "PvZ Level Select Mod",
+  "description": "复刻无尽版冒险模式选关功能",
+  "authors": [
+    "MoeLuoYu"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "io.github.pvzjre.levelselect.LevelSelectMod"
+    ]
+  },
+  "mixins": [
+    "levelselect.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=1.1.0",
+    "pvz-portable": "*"
+  },
+  "contact": {
+    "sources": "https://github.com/PvZJRE/pvz-level-select-mod",
+    "issues": "https://github.com/PvZJRE/pvz-level-select-mod/issues"
+  },
+  "contributors": [
+    "PvZJRE"
+  ]
+}

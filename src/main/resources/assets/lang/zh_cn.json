@@ -1,0 +1,14 @@
+{
+  "levelselect.title.fallback": "冒险模式",
+  "levelselect.playthrough.first": "冒险模式一周目",
+  "levelselect.playthrough.second": "冒险模式二周目",
+  "levelselect.second.suffix": "——二周目",
+  "levelselect.second.prefix": "F",
+  "levelselect.stage.1": "僵尸来袭",
+  "levelselect.stage.2": "黑幕降临",
+  "levelselect.stage.3": "后院告急",
+  "levelselect.stage.4": "迷雾重重",
+  "levelselect.stage.5": "屋顶决战",
+  "levelselect.locked.title": "关卡未解锁",
+  "levelselect.locked.body": "你必须完成之前的关卡来解锁本关卡"
+}
