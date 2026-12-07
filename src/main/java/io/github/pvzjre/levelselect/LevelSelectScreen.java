@@ -159,8 +159,8 @@ public class LevelSelectScreen extends Widget {
     private static final int LOCK_W = (int) (LOCK_SRC_W * LOCK_SCALE);
     private static final int LOCK_H = (int) (LOCK_SRC_H * LOCK_SCALE);
     // 锁头位置独立于封印组合（不随其联动），直接给出在卡位上的绝对偏移
-    private static final int LOCK_OFFSET_X = (int) (CARD_W * 0.71f) + 17;
-    private static final int LOCK_OFFSET_Y = (int) (CARD_H * 0.381f);
+    private static final int LOCK_OFFSET_X = (int) (CARD_W * 0.71f) + 16;
+    private static final int LOCK_OFFSET_Y = (int) (CARD_H * 0.381f) - 2;
 
     // 三级页面（大关内页）：相框卡（StageSelectFrame 411x342）×0.9 轮播，仅拖拽翻页
     // （不放左右箭头，无标题与指示点）；相框内嵌关卡照片，红标签写关卡号，非焦点卡叠
