@@ -151,7 +151,7 @@ public class LevelSelectScreen extends Widget {
     private static final float SEAL_SCALE = 0.36f;
     private static final int SEAL_W = (int) (SEAL_SRC_W * SEAL_SCALE);
     private static final int SEAL_H = (int) (SEAL_SRC_H * SEAL_SCALE);
-    private static final int SEAL_OFFSET_X = (int) (CARD_W * 0.673f) + 15;
+    private static final int SEAL_OFFSET_X = (int) (CARD_W * 0.673f) + 17;
     private static final int SEAL_OFFSET_Y = (int) (CARD_H * 0.29f);
     private static final float LOCK_SCALE = 0.38f;
     private static final int LOCK_SRC_W = 114;
@@ -159,7 +159,7 @@ public class LevelSelectScreen extends Widget {
     private static final int LOCK_W = (int) (LOCK_SRC_W * LOCK_SCALE);
     private static final int LOCK_H = (int) (LOCK_SRC_H * LOCK_SCALE);
     // 锁头位置独立于封印组合（不随其联动），直接给出在卡位上的绝对偏移
-    private static final int LOCK_OFFSET_X = (int) (CARD_W * 0.71f) + 15;
+    private static final int LOCK_OFFSET_X = (int) (CARD_W * 0.71f) + 17;
     private static final int LOCK_OFFSET_Y = (int) (CARD_H * 0.381f);
 
     // 三级页面（大关内页）：相框卡（StageSelectFrame 411x342）×0.9 轮播，仅拖拽翻页
